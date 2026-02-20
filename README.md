@@ -13,7 +13,7 @@ Implementação de uma aplicação de marketplace para análise de manipulação
 # Tecnologias usadas
 - <kbd> HTML5 </kbd>
 - <kbd> CSS3 </kbd>
-- <kbd> JavaScrip </kbd>
+- <kbd> JavaScript </kbd>
 
 # Autor
 
