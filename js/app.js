@@ -1,3 +1,4 @@
+
 let totalGeral;
 limpar();
 
@@ -8,6 +9,12 @@ function adicionar() {
     let quantidade = document.getElementById('quantidade').value;
     let preco = quantidade * valorUnitario;
 
+    if (quantidade <= 0) {
+
+        alert("É necessário adicionar um produto no carrinho para prosseguir");
+                
+    } else {
+
     let carrinho = document.getElementById('lista-produtos');
     carrinho.innerHTML = carrinho.innerHTML + `<section class="carrinho__produtos__produto">
     <span class="texto-azul">${quantidade}x</span> ${nomeProduto} <span class="texto-azul">R${preco}</span>
@@ -16,7 +23,10 @@ function adicionar() {
     totalGeral = totalGeral + preco;
     let campoTotal = document.getElementById('valor-total');
     campoTotal.textContent = `R$ ${totalGeral}`;
-    document.getElementById('quantidade').value = 0;
+    document.getElementById('quantidade').value = 0;   
+    
+    }
+
 }
 
 function limpar() {
